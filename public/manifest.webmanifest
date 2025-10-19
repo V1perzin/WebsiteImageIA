@@ -1,0 +1,21 @@
+{
+  "name": "Galeria IA Social 18+ (Avançado)",
+  "short_name": "GaleriaIA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "description": "Galeria IA com usuários, senha/avatares, likes/comentários por usuário e gate 18+ configurável.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
